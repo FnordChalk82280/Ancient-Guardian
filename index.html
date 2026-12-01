@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ancient‑Guardian</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 70px;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1f2937;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-wrap {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-wrap img {
+            height: 48px;
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            transition: none;
+        }
+
+        nav a,
+            .work-item,
+            .download-btn {
+            transition: transform 0.12s ease;
+        }
+
+        nav a:active,
+            .work-item:active,
+            .download-btn:active {
+            transform: scale(0.9);
+        }
+
+        section {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 5%;
+        }
+
+        .hero img {
+            height: 140px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 24px;
+            border-left: 5px solid #2563eb;
+            padding-left: 12px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 24px;
+            border-radius: 10px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+
+        .work-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            text-decoration: none;
+            color: #222;
+        }
+
+        .work-item img {
+            height: 100px;
+            width: auto;
+        }
+
+        .copy-mail {
+            cursor: pointer;
+        }
+
+        footer {
+            background: #1f2937;
+            color: #aaa;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-wrap">
+            <img src="https://img.remit.ee/i/TvO3c3jSEEVQ" alt="Ancient‑Guardian">
+            <span class="logo-text">Ancient‑Guardian</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#team">人员</a></li>
+                <li><a href="#works">主作品</a></li>
+                <li><a href="#contact">联系</a></li>
+                <li><a href="#trivial">琐事</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <img src="https://img.remit.ee/i/TvO3c3jSEEVQ" alt="Ancient‑Guardian">
+        <h1>Ancient‑Guardian</h1>
+    </section>
+
+    <section id="about">
+        <h2>关于</h2>
+        <div class="card">
+            <p>Ancient‑Guardian</p>
+            <p>一个专注于打造神圣内容的小团队，我们会生产很多神圣的内容。</p>
+        </div>
+    </section>
+
+    <section id="team">
+        <h2>人员</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>37-FnordChalk82280</h3>
+                <p>创办者/首席创意师</p>
+            </div>
+            <div class="card">
+                <h3>38</h3>
+                <p>Bug检查员</p>
+            </div>
+            <div class="card">
+                <h3>4</h3>
+                <p>-</p>
+            </div>
+            <div class="card">
+                <h3>48</h3>
+                <p>-</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="works">
+        <h2>主作品</h2>
+        <div class="card-container">
+            <div class="card">
+                <a href="/FightRuler/FightRuler.html" class="work-item">
+                    <h3>斗尺文明</h3>
+                    <img src="https://img.remit.ee/i/5Q0SAKcPxSdN" alt="斗尺文明">
+                </a>
+            </div>
+            <div class="card">
+                <h3>学校经</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>联系</h2>
+        <div class="card">
+            <p>邮箱: <span class="copy-mail" id="mail">ancient-guardian@foxmail.com</span></p>
+        </div>
+    </section>
+
+    <section id="trivial">
+        <h2>琐事</h2>
+        <div class="card">
+            <p>该工作室在 2026.10.8 被 37-FnordChalk82280 创建。</p>
+            <p>我们甚至招聘了字节跳动的人员来当程序员。也许是豆包？</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;这个网站里面的代码几乎都是豆包写的，也许除了这条。</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;DeepSeek被我用来当专门负责 斗尺文明 的程序员了。</p>
+            <p>学校经记载了很多老师、法则、传说等，山海经的学校版。</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© Ancient-Guardian</p>
+    </footer>
+
+    <script>
+        const mailEl = document.getElementById('mail');
+        const mailText = 'ancient-guardian@foxmail.com';
+
+        mailEl.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(mailText);
+            } catch (err) {
+                const textarea = document.createElement('textarea');
+                textarea.value = mailText;
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+            }
+        });
+    </script>
+</body>
+</html>
