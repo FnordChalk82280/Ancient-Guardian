@@ -102,10 +102,22 @@
             border-top: 3px solid #87CEFA;
         }
 
-        .download-btn {
+        .Android-download-btn {
             display: inline-block;
-            background: #FFD700;
-            color: #333;
+            background: #5EFF62;
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            pointer-events: none;
+            opacity: 0.7;
+        }
+
+        .Windows-download-btn {
+            display: inline-block;
+            background: #00A1FF;
+            color: #fff;
             padding: 12px 28px;
             border-radius: 8px;
             font-size: 18px;
@@ -173,7 +185,8 @@
     <section id="download">
         <h2>下载</h2>
         <div class="card">
-            <span class="download-btn">Android 下载 ( 内测中暂未提供下载 )</span>
+            <span class="Android-download-btn">Android 下载 ( 内测中暂未提供下载 )</span>
+            <span class="Windows-download-btn">Windows 下载 ( 内测中暂未提供下载 )</span>
         </div>
     </section>
 
@@ -181,10 +194,23 @@
         <h2>更新日志</h2>
         <div class="card">
             <div class="log-item">
+                <div class="log-version">v0.0.5(Beta6)</div>
+                <div>·修改了打错的文件名称</div>
+                <div>·修改界面颜色</div>
+                <div>·修复了隐私政策显示错误问题</div>
+                <div>·添加练习功能</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;点击主界面的“练习”按钮即可进入</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;可以在里面自己跟自己斗尺</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;有蓄能、摇杆、瞄准线等</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;目前还未添加贴图</div>
+                <div class="log-time">-2026.12.10</div>
+            </div>
+        <div class="card">
+            <div class="log-item">
                 <div class="log-version">v0.0.4(Beta5)</div>
                 <div>·修改了打错的包名</div>
                 <div>·增加隐私政策确认</div>
-                <div>·去除登录账号步骤
+                <div>·去除登录账号步骤</div>
                 <div>&nbsp;&nbsp;&nbsp;&nbsp;现在初始进入游戏，系统会随机分配用户名</div>
                 <div>&nbsp;&nbsp;&nbsp;&nbsp;用户名现在可直接修改</div>
                 <div>·添加皮肤系统</div>
@@ -221,7 +247,8 @@
             <div class="log-item">
                 <div class="log-version">v0.0.2(Beta2)</div>
                 <div>·加入存档功能</div>
-                <div>&nbsp;&nbsp;&nbsp;&nbsp;会在外部存储目录生成一个未加密的Save.Ruler文件</div>
+                <div>&nbsp;&nbsp;&nbsp;&nbsp;会在外部存储目录生成一个未加密的Save.Ruler文件 ( v0.0.3起变为加密形式 )</div>
+                <div>·修改了包名</div>
                 <div class="log-time">-2026.10.27</div>
             </div>
         </div>
